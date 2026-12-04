@@ -1,4 +1,5 @@
 <?php
+// Handles adding a new student record
 header('Content-Type: application/json');
 require_once __DIR__ . '/db.php';   // galing dito ang $pdo
 
